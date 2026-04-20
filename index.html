@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adarsh Paradise</title>
+
+<style>
+body{
+    margin:0;
+    font-family:'Segoe UI',sans-serif;
+    scroll-behavior:smooth;
+}
+
+/* HEADER */
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    background:#7a0c14;
+    color:white;
+    padding:15px;
+    text-align:center;
+    z-index:1000;
+}
+
+/* HERO */
+.hero{
+    height:100vh;
+    background:url('Adarsh_paradise/A1.jpg') center/cover no-repeat;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.hero-text{
+    background:rgba(0,0,0,0.6);
+    padding:25px 50px;
+    color:white;
+    border-radius:10px;
+    text-align:center;
+}
+
+/* SECTIONS */
+section{
+    padding:80px 20px;
+    max-width:1100px;
+    margin:auto;
+}
+
+/* ABOUT BOX */
+.highlight{
+    background:#f9f3e6;
+    padding:20px;
+    border-left:5px solid #7a0c14;
+    border-radius:10px;
+    margin-top:20px;
+    font-weight:500;
+}
+
+/* SPEC GRID */
+.specs{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+/* AMENITIES */
+.amenities{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:15px;
+}
+
+.amenities div{
+    background:#f1f1f1;
+    padding:15px;
+    text-align:center;
+    border-radius:10px;
+    font-weight:bold;
+}
+
+/* GALLERY */
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:15px;
+}
+
+.gallery img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+}
+
+/* CONTACT */
+form{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+input,textarea{
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    padding:12px;
+    background:#7a0c14;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+/* WHATSAPP */
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    color:white;
+    padding:15px;
+    border-radius:50%;
+    font-size:22px;
+    text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>Adarsh Paradise</h2>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+<div class="hero-text">
+<h1>Adarsh Paradise</h1>
+<p>Dreams Are Meant To Come True</p>
+</div>
+</div>
+
+<!-- ABOUT -->
+<section>
+<h2>About Project</h2>
+
+<p><b>Step into the Enchanted Oasis of Adarsh Paradise Where Dreams Take Flight</b></p>
+
+<div class="highlight">
+Adarsh Paradise is a premium residential project located in Hoskote with excellent connectivity at the junction of State and National Highways.<br><br>
+
+• 238 well-designed 2 & 3 BHK flats across 6 blocks<br>
+• Spread over 2 Acres 37 Guntas<br>
+• Combines modern architecture, luxury & comfort<br>
+• Spacious, airy & eco-friendly living design<br>
+• Ideal for families & working professionals
+</div>
+</section>
+
+<!-- SPECIFICATIONS -->
+<section>
+<h2>Specifications</h2>
+
+<div class="specs">
+<div>
+<p><b>Structure:</b> RCC framed, seismic compliant with block masonry</p>
+<p><b>Railings:</b> MS railings for balconies & stairs</p>
+<p><b>Paint:</b> Exterior & interior premium finish</p>
+<p><b>Flooring:</b> Vitrified tiles, anti-skid in wet areas</p>
+<p><b>Toilets:</b> Jaguar/Kohler fittings with false ceiling</p>
+<p><b>Internet:</b> DTH & internet provision</p>
+</div>
+
+<div>
+<p><b>Lifts:</b> 8-passenger lifts with auto rescue</p>
+<p><b>Security:</b> 24/7 CCTV & intercom</p>
+<p><b>Kitchen:</b> RO, chimney & hob provision</p>
+<p><b>Doors:</b> Teakwood & engineered shutters</p>
+<p><b>Windows:</b> UPVC with mesh & grills</p>
+<p><b>Electrical:</b> Concealed copper wiring</p>
+</div>
+</div>
+</section>
+
+<!-- AMENITIES -->
+<section>
+<h2>Amenities</h2>
+
+<div class="amenities">
+<div>Club House</div>
+<div>Indoor Games</div>
+<div>Gym</div>
+<div>Swimming Pool</div>
+<div>Jogging Track</div>
+<div>Children's Play Area</div>
+<div>Kids Play Area</div>
+<div>Badminton Court</div>
+<div>Cricket Practice Pitch</div>
+<div>Senior Citizen Park</div>
+<div>Throw Ball Court</div>
+<div>Half Basketball Court</div>
+<div>Basketball Court</div>
+</div>
+</section>
+
+<!-- ABOUT BUILDER -->
+<section>
+<h2>About the Builder 
+<span onclick="speakBuilder()" style="cursor:pointer; font-size:18px;">🔊</span>
+</h2>
+
+<div style="display:flex; flex-wrap:wrap; gap:20px; align-items:center;">
+
+<img src="Adarsh_paradise/A12.jpg" style="width:350px; border-radius:10px;">
+
+<div id="builderText" style="flex:1; min-width:250px;">
+
+<p><b>Meet A1 Builders</b>, a venture born in 2023 with a bold mission: to craft top-notch buildings and affordable communities. At its helm is <b>Sri K.H. Krishnamurthy</b>, a visionary who transformed from a humble farmer to a dynamic entrepreneur.</p>
+
+<p>Born in a farmer's family, Krishnamurthy's journey began by supplying fresh produce to Supermarket giants like Food World, Spencers, Big Bazaar, Reliance Fresh, More and Namdharis. His entrepreneurial spirit didn't stop there, started tyre dealership and distribution in the name of <b>Krishna Enterprises</b> for MRF and Appolo tyres and then he launched <b>A1 Fresh World</b>, a chain of trusted Supermarkets in Whitefield.</p>
+
+<p>Now, <b>Krishnamurthy's dream project, Adarsh Paradise</b>, is underway since July 2023. <b>A1 Builders</b> aims to create quality spaces at affordable prices. From fields to concrete dreams, Krishnamurthy's story is about growth, resilience, and making dreams come true.</p>
+
+</div>
+</div>
+</section>
+
+<!-- GALLERY -->
+<section>
+<h2>Gallery</h2>
+
+<div class="gallery">
+<img src="Adarsh_paradise/A2.jpg">
+<img src="Adarsh_paradise/A3.jpg">
+<img src="Adarsh_paradise/A4.jpg">
+<img src="Adarsh_paradise/A5.jpg">
+<img src="Adarsh_paradise/A6.jpg">
+<img src="Adarsh_paradise/A7.jpg">
+<img src="Adarsh_paradise/A8.jpg">
+<img src="Adarsh_paradise/A9.jpg">
+<img src="Adarsh_paradise/A10.jpg">
+<img src="Adarsh_paradise/A11.jpg">
+<img src="Adarsh_paradise/A12.jpg">
+<img src="Adarsh_paradise/A13.jpg">
+<img src="Adarsh_paradise/A14.jpg">
+<img src="Adarsh_paradise/A15.jpg">
+</div>
+
+</section>
+
+<!-- CONTACT -->
+<section>
+<h2>Contact Us</h2>
+
+<form>
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<textarea placeholder="Your Message"></textarea>
+<button type="submit">Send Enquiry</button>
+</form>
+
+</section>
+
+<!-- WHATSAPP -->
+<a class="whatsapp"
+href="https://wa.me/918867877209?text=Hello%20I%20am%20interested%20in%20Adarsh%20Paradise%20project"
+target="_blank">
+💬
+</a>
+
+<script>
+function speakBuilder(){
+    let text = document.getElementById("builderText").innerText;
+    let speech = new SpeechSynthesisUtterance(text);
+    speech.lang = "en-IN";
+    window.speechSynthesis.speak(speech);
+}
+</script>
+
+</body>
+</html>
